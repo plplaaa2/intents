@@ -1,0 +1,10 @@
+---
+# HassPauseTimer - name_only
+# example: 피자 타이머 일시정지해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_name:name} 타이머 일시정지해줘"
+    example: "피자 타이머 일시정지해줘"
+    response: "default"

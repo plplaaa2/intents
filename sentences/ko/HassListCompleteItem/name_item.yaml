@@ -1,0 +1,15 @@
+---
+# HassListCompleteItem - name_item
+# example: 집안일 목록에서 쓰레기 버리기 완료해줘
+# slots: {item}, {name}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 목록에서 {todo_list_item:item} 완료해줘"
+      - "{todo_list_item:item}[을|를] {name} 목록에서 완료해줘"
+      - "{name} 목록에서 {todo_list_item:item} 체크해줘"
+    example: "집안일 목록에서 쓰레기 버리기 완료해줘"
+    name_domains:
+      - "todo"
+    response: "item_completed"

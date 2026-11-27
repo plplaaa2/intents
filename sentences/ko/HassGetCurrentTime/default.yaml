@@ -4,8 +4,9 @@
 
 language: "ko"
 data:
+  # Add a polite spoken variant. Related: tests/ko/HassGetCurrentTime/default.yaml.
   - sentences:
-      - "[지금] (몇 시야|몇 시지|몇 시인가요)"
+      - "[지금] (몇 시야|몇 시지|몇 시인가요|몇 시예요)"
       - "[지금] 시간 (알려줘|말해줘|뭐야)"
     example: "지금 몇 시야"
     response: "default"

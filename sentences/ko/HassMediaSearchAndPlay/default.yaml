@@ -1,0 +1,13 @@
+---
+# HassMediaSearchAndPlay - default
+# example: 오피스 틀어줘
+# slots: {search_query}
+# context_area: true
+
+language: "ko"
+data:
+  - sentences:
+      - "{search_query} 틀어줘"
+      - "{search_query} 재생해줘"
+    example: "오피스 틀어줘"
+    response: "default"

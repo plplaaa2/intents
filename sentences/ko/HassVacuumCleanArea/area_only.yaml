@@ -1,0 +1,12 @@
+---
+# HassVacuumCleanArea - area_only
+# example: 거실 청소기 돌려줘
+# slots: {area}
+
+language: "ko"
+data:
+  - sentences:
+      - "{area} 청소해줘"
+      - "{area} 청소기 돌려줘"
+    example: "거실 청소기 돌려줘"
+    response: "default"

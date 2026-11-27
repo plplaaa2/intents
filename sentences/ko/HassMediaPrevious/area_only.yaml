@@ -1,0 +1,12 @@
+---
+# HassMediaPrevious - area_only
+# example: 거실에서 이전 곡 재생해줘
+# slots: {area}
+
+language: "ko"
+data:
+  - sentences:
+      - "{area}에서 (이전|지난) 곡 (재생해|틀어줘)"
+      - "{area}의 (이전|지난) 노래 재생해줘"
+    example: "거실에서 이전 곡 재생해줘"
+    response: "default"

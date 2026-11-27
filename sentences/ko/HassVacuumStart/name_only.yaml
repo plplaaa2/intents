@@ -1,0 +1,14 @@
+---
+# HassVacuumStart - name_only
+# example: 로버 청소 시작해줘
+# slots: {name}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 청소 시작해줘"
+      - "{name} 청소기 돌려줘"
+    example: "로버 청소 시작해줘"
+    name_domains:
+      - "vacuum"
+    response: "default"

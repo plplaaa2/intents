@@ -1,0 +1,15 @@
+---
+# HassTurnOn - name_area_scene
+# example: 거실 무드 조명 장면으로 바꿔줘
+# slots: {name}, {area}
+
+language: "ko"
+data:
+  - sentences:
+      - "{area}에서 {name} 장면 켜줘"
+      - "{area} {name} 장면으로 바꿔줘"
+      - "{name} 장면을 {area}에서 켜줘"
+    example: "거실 무드 조명 장면으로 바꿔줘"
+    name_domains:
+      - "scene"
+    response: "scene"

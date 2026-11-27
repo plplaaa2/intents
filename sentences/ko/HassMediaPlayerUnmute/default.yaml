@@ -1,0 +1,15 @@
+---
+# HassMediaPlayerUnmute - default
+# example: 음소거 해제해줘
+# context_area: true
+
+language: "ko"
+data:
+  - sentences:
+      - "[<here>] [미디어|음악|소리] (음소거 해제|음소거 해제해|음소거 해제해줘|소리 켜줘)"
+    example: "음소거 해제해줘"
+    response: "default"
+  - sentences:
+      - "[<here>] [미디어|음악|소리] 음소거 해제[해]"
+    response: "default"
+    speech_to_phrase: true

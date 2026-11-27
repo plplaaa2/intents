@@ -1,0 +1,14 @@
+---
+# HassMediaPlayerMute - name_only
+# example: TV 음소거해줘
+# slots: {name}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 음소거해줘"
+      - "{name} 소리 꺼줘"
+    example: "TV 음소거해줘"
+    name_domains:
+      - "media_player"
+    response: "default"

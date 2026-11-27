@@ -1,0 +1,11 @@
+---
+# HassStartTimer - hours_seconds
+# example: 1초 타이머 설정해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_seconds:seconds}초 타이머 [<timer_set>]"
+      - "타이머 {timer_seconds:seconds}초로 <timer_set>"
+    example: "1초 타이머 설정해줘"
+    response: "default"

@@ -1,0 +1,11 @@
+---
+# HassIncreaseTimer - name_hours
+# example: {timer_name:name} 타이머 1시간만큼 늘려줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_name:name} 타이머 {timer_hours:hours}시간만큼 늘려줘"
+      - "{timer_hours:hours}시간 {timer_name:name} 타이머 늘려줘"
+    example: "{timer_name:name} 타이머 1시간만큼 늘려줘"
+    response: "default"

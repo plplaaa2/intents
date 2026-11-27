@@ -1,0 +1,15 @@
+---
+# HassLightSet - color_only
+# example: 조명을 빨간색으로 바꿔줘
+# slots: {color}
+# context_area: true
+
+language: "ko"
+data:
+  - sentences:
+      - "[<here>] [조명] 색[을] {color}[로|으로] [<set>]"
+      - "[<here>] 조명[을] {color}[로|으로] 바꿔줘"
+      - "[<here>] 조명 색상을 {color}[로|으로] 바꿔줘"
+    example: "조명을 빨간색으로 바꿔줘"
+    inferred_domain: "light"
+    response: "color"

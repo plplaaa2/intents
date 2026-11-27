@@ -1,0 +1,12 @@
+---
+# HassMediaSearchAndPlay - area_only
+# example: 거실에서 오피스 틀어줘
+# slots: {area}, {search_query}
+
+language: "ko"
+data:
+  - sentences:
+      - "{area}에서 {search_query} 틀어줘"
+      - "{area}에서 {search_query} 재생해줘"
+    example: "거실에서 오피스 틀어줘"
+    response: "default"

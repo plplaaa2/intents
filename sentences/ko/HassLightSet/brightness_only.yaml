@@ -1,0 +1,20 @@
+---
+# HassLightSet - brightness_only
+# example: 밝기를 50%로 설정해줘
+# slots: {brightness}
+# context_area: true
+
+language: "ko"
+data:
+  - sentences:
+      - "밝기[를] {brightness}[ ][%|퍼센트|프로][로] [<numeric_value_set>]"
+      - "밝기[를] {brightness_level:brightness}[로] [<numeric_value_set>]"
+      - "여기 밝기[를] {brightness}[ ][%|퍼센트|프로][로] [<numeric_value_set>]"
+    example: "밝기를 50%로 설정해줘"
+    inferred_domain: "light"
+    response: "brightness"
+  - sentences:
+      - "밝기를 {brightness}[ ]%로 설정해"
+    inferred_domain: "light"
+    response: "brightness"
+    speech_to_phrase: true

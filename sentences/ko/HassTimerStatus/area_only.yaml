@@ -1,0 +1,11 @@
+---
+# HassTimerStatus - area_only
+# example: 주방 타이머 얼마나 남았어
+
+language: "ko"
+data:
+  - sentences:
+      - "{area} 타이머 얼마나 남았어"
+      - "{area} 타이머 남은 시간 알려줘"
+    example: "주방 타이머 얼마나 남았어"
+    response: "default"

@@ -1,0 +1,15 @@
+---
+# HassSetPosition - device_class
+# example: 커튼 위치를 50%로 설정해줘
+# slots: {device_class}, {position}
+# context_area: true
+
+language: "ko"
+data:
+  - sentences:
+      - "[<here>] {cover_classes:device_class} 위치[를] {position}[ ][%|퍼센트|프로][로] [<set>]"
+      - "[<here>] {cover_classes:device_class}[을|를] {position}[ ][%|퍼센트|프로] 열어줘"
+      - "[<here>] {cover_classes:device_class}[을|를] {position}[ ][%|퍼센트|프로] 닫아줘"
+    example: "커튼 위치를 50%로 설정해줘"
+    inferred_domain: "cover"
+    response: "cover_device_class"

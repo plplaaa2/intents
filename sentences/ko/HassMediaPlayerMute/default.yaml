@@ -1,0 +1,15 @@
+---
+# HassMediaPlayerMute - default
+# example: 음소거해줘
+# context_area: true
+
+language: "ko"
+data:
+  - sentences:
+      - "[<here>] [미디어|음악|소리] (음소거|음소거해|음소거해줘|조용히 해)"
+    example: "음소거해줘"
+    response: "default"
+  - sentences:
+      - "[<here>] [미디어|음악|소리] (음소거|음소거해)"
+    response: "default"
+    speech_to_phrase: true

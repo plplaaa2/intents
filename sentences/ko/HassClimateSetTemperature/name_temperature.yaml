@@ -1,0 +1,14 @@
+---
+# HassClimateSetTemperature - name_temperature
+# example: 사무실 온도 조절기를 20도로 설정해줘
+# slots: {name}, {temperature}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 온도[를] {temperature}[ ][°|도][로] [<numeric_value_set>]"
+      - "{name} 온도 조절기[를] {temperature}[ ][°|도]로 맞춰줘"
+    example: "사무실 온도를 20도로 설정해줘"
+    name_domains:
+      - "climate"
+    response: "default"

@@ -1,0 +1,11 @@
+---
+# HassDecreaseTimer - hours_minutes
+# example: 타이머를 1시간 1분 줄여줘
+
+language: "ko"
+data:
+  - sentences:
+      - "타이머를 {timer_hours:hours}시간 {timer_minutes:minutes}분 줄여줘"
+      - "{timer_hours:hours}시간 {timer_minutes:minutes}분만큼 타이머를 줄여줘"
+    example: "타이머를 1시간 1분 줄여줘"
+    response: "default"

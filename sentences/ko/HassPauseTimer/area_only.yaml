@@ -1,0 +1,10 @@
+---
+# HassPauseTimer - area_only
+# example: 주방 타이머 일시정지해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{area} 타이머 일시정지해줘"
+    example: "주방 타이머 일시정지해줘"
+    response: "default"

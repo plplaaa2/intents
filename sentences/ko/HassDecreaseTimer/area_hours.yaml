@@ -1,0 +1,11 @@
+---
+# HassDecreaseTimer - area_hours
+# example: {area} 타이머 1시간만큼 줄여줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{area} 타이머 {timer_hours:hours}시간만큼 줄여줘"
+      - "{timer_hours:hours}시간 {area} 타이머 줄여줘"
+    example: "{area} 타이머 1시간만큼 줄여줘"
+    response: "default"

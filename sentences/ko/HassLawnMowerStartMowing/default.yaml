@@ -1,0 +1,11 @@
+---
+# HassLawnMowerStartMowing - default
+# example: 잔디 깎아줘
+
+language: "ko"
+data:
+  - sentences:
+      - "잔디 (깎아줘|깎기 시작해줘)"
+      - "잔디깎이 시작해줘"
+    example: "잔디 깎아줘"
+    response: "default"

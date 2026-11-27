@@ -1,0 +1,12 @@
+---
+# HassCancelTimer - area_only
+# example: 주방 타이머 취소해줘
+# slots: {area}
+
+language: "ko"
+data:
+  - sentences:
+      - "{area}[에] 있는 [내] 타이머 <timer_cancel>"
+      - "{area} 타이머 <timer_cancel>"
+    example: "주방 타이머 취소해줘"
+    response: "default"

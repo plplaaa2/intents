@@ -1,0 +1,11 @@
+---
+# HassUnpauseTimer - minutes_only
+# example: 1분 타이머 재개해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_minutes:start_minutes}분 타이머 다시 시작해줘"
+      - "{timer_minutes:start_minutes}분 타이머 재개해줘"
+    example: "1분 타이머 재개해줘"
+    response: "default"

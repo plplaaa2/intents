@@ -1,0 +1,21 @@
+---
+# HassSetPosition - name_only
+# example: 침실 커튼 위치를 50%로 설정해줘
+# slots: {name}, {position}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 위치[를] {position}[ ][%|퍼센트|프로][로] [<set>]"
+      - "{name}[을|를] {position}[ ][%|퍼센트|프로] 열어줘"
+      - "{name}[을|를] {position}[ ][%|퍼센트|프로] 닫아줘"
+    example: "침실 커튼 위치를 50%로 설정해줘"
+    name_domains: "default"
+    response: "default"
+  - sentences:
+      - "{name} 위치를 {position}[ ]%로 설정해"
+    name_domains:
+      - "cover"
+      - "valve"
+    response: "default"
+    speech_to_phrase: true

@@ -1,0 +1,28 @@
+---
+# HassRespond - default
+
+language: "ko"
+data:
+  - sentences:
+      - "(안녕|안녕하세요) [홈 어시스턴트]"
+    response: "hello"
+
+  - sentences:
+      - "항상 (듣고 있어|녹음하고 있어)"
+      - "항상 듣거나 녹음해"
+    response: "listening"
+
+  - sentences:
+      - "내 데이터는 어디로 가"
+      - "내 데이터가 어디로 전송돼"
+    response: "data"
+
+  - sentences:
+      - "무슨 말을 할 수 있어"
+      - "무엇을 물어볼 수 있어"
+    response: "commands"
+
+  - sentences:
+      - "누가 만들었어"
+      - "누가 개발했어"
+    response: "creator"

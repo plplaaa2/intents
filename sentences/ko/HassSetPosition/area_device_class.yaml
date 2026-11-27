@@ -1,0 +1,13 @@
+---
+# HassSetPosition - area_device_class
+# example: 침실 커튼을 50% 열어줘
+# slots: {area}, {device_class}, {position}
+
+language: "ko"
+data:
+  - sentences:
+      - "{area} {cover_classes:device_class} 위치[를] {position}[ ][%|퍼센트|프로][로] [<set>]"
+      - "{area}에 있는 {cover_classes:device_class}[을|를] {position}[ ][%|퍼센트|프로] 열어줘"
+    example: "침실 커튼을 50% 열어줘"
+    inferred_domain: "cover"
+    response: "cover_device_class"

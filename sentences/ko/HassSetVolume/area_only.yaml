@@ -1,0 +1,12 @@
+---
+# HassSetVolume - area_only
+# example: 거실 볼륨을 70%로 설정해줘
+# slots: {area}, {volume_level}
+
+language: "ko"
+data:
+  - sentences:
+      - "{area} 볼륨[을] {volume:volume_level}[ ][%|퍼센트|프로][로] [<numeric_value_set>]"
+      - "{area} 소리 크기[를] {volume:volume_level}[ ][%|퍼센트|프로][로] 설정해줘"
+    example: "거실 볼륨을 70%로 설정해줘"
+    response: "default"

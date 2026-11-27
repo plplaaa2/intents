@@ -1,0 +1,16 @@
+---
+# HassSetVolumeRelative - name_only
+# example: TV 볼륨을 10% 낮춰줘
+# slots: {volume_step}, {name}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 볼륨[을] {volume_step_up:volume_step}[ ][%|퍼센트|프로][만큼] 올려줘"
+      - "{name} 볼륨[을] {volume_step_down:volume_step}[ ][%|퍼센트|프로][만큼] 내려줘"
+      - "{name} 소리[를] {volume_step_up:volume_step}[ ][%|퍼센트|프로][만큼] 키워줘"
+      - "{name} 소리[를] {volume_step_down:volume_step}[ ][%|퍼센트|프로][만큼] 줄여줘"
+    example: "TV 볼륨을 10% 낮춰줘"
+    name_domains:
+      - "media_player"
+    response: "default"

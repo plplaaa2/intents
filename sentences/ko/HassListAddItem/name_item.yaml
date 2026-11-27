@@ -1,0 +1,15 @@
+---
+# HassListAddItem - name_item
+# example: 장보기 목록에 사과 추가해줘
+# slots: {item}, {name}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 목록에 {todo_list_item:item} 추가해줘"
+      - "{todo_list_item:item}[을|를] {name} 목록에 추가해줘"
+      - "{name} 목록에 {todo_list_item:item} 넣어줘"
+    example: "장보기 목록에 사과 추가해줘"
+    name_domains:
+      - "todo"
+    response: "item_added"

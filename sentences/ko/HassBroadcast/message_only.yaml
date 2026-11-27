@@ -1,0 +1,12 @@
+---
+# HassBroadcast - message_only
+# example: 저녁 준비됐다고 방송해줘
+# slots: {message}
+
+language: "ko"
+data:
+  - sentences:
+      - "{message}(라고|라고 말해) (방송해|알려줘)"
+      - "{message}라고 전체에 방송해줘"
+    example: "저녁 준비됐다고 방송해줘"
+    response: "default"

@@ -1,0 +1,20 @@
+---
+# HassSetVolumeRelative - default
+# example: 볼륨을 10% 높여줘
+# slots: {volume_step}
+# context_area: true
+
+language: "ko"
+data:
+  - sentences:
+      - "볼륨[을] {volume_step_up:volume_step}[ ][%|퍼센트|프로][만큼] 올려줘"
+      - "볼륨[을] {volume_step_down:volume_step}[ ][%|퍼센트|프로][만큼] 내려줘"
+      - "소리[를] {volume_step_up:volume_step}[ ][%|퍼센트|프로][만큼] 키워줘"
+      - "소리[를] {volume_step_down:volume_step}[ ][%|퍼센트|프로][만큼] 줄여줘"
+    example: "볼륨을 10% 높여줘"
+    response: "default"
+  - sentences:
+      - "볼륨을 {volume_step_up:volume_step}[ ]% 높여줘"
+      - "볼륨을 {volume_step_down:volume_step}[ ]% 낮춰줘"
+    response: "default"
+    speech_to_phrase: true

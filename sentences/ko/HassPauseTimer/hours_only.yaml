@@ -1,0 +1,10 @@
+---
+# HassPauseTimer - hours_only
+# example: 1시간 타이머 일시정지해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_hours:start_hours}시간 타이머 일시정지해줘"
+    example: "1시간 타이머 일시정지해줘"
+    response: "default"

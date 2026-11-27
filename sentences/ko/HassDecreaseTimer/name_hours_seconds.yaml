@@ -1,0 +1,11 @@
+---
+# HassDecreaseTimer - name_hours_seconds
+# example: {timer_name:name} 타이머 1시간 1초만큼 줄여줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_name:name} 타이머 {timer_hours:hours}시간 {timer_seconds:seconds}초만큼 줄여줘"
+      - "{timer_hours:hours}시간 {timer_seconds:seconds}초 {timer_name:name} 타이머 줄여줘"
+    example: "{timer_name:name} 타이머 1시간 1초만큼 줄여줘"
+    response: "default"

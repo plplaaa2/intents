@@ -1,0 +1,15 @@
+---
+# HassVacuumCleanArea - name_area
+# example: 로버로 거실 청소해줘
+# slots: {name}, {area}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 청소기로 {area} 청소해줘"
+      - "{name} 청소기로 {area} 청소해줘"
+      - "{area}를 {name}로 청소해줘"
+    example: "로버로 거실 청소해줘"
+    name_domains:
+      - "vacuum"
+    response: "default"

@@ -1,0 +1,14 @@
+---
+# HassMediaPrevious - name_only
+# example: TV에서 이전 곡 재생해줘
+# slots: {name}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name}에서 (이전|지난) 곡 (재생해|틀어줘)"
+      - "{name}의 이전 노래 재생해줘"
+    example: "TV에서 이전 곡 재생해줘"
+    name_domains:
+      - "media_player"
+    response: "default"

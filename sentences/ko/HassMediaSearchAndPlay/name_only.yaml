@@ -1,0 +1,14 @@
+---
+# HassMediaSearchAndPlay - name_only
+# example: TV에서 오피스 틀어줘
+# slots: {name}, {search_query}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name}에서 {search_query} 틀어줘"
+      - "{name}에서 {search_query} 재생해줘"
+    example: "TV에서 오피스 틀어줘"
+    name_domains:
+      - "media_player"
+    response: "default"

@@ -1,0 +1,14 @@
+---
+# HassLawnMowerStartMowing - name_only
+# example: 클리피 잔디깎이 시작해줘
+# slots: {name}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 잔디깎이 시작해줘"
+      - "{name} 잔디 깎아줘"
+    example: "클리피 잔디깎이 시작해줘"
+    name_domains:
+      - "lawn_mower"
+    response: "default"

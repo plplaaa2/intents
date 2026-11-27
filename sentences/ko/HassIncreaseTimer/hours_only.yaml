@@ -1,0 +1,11 @@
+---
+# HassIncreaseTimer - hours_only
+# example: 타이머를 1시간 늘려줘
+
+language: "ko"
+data:
+  - sentences:
+      - "타이머를 {timer_hours:hours}시간 늘려줘"
+      - "{timer_hours:hours}시간만큼 타이머를 늘려줘"
+    example: "타이머를 1시간 늘려줘"
+    response: "default"

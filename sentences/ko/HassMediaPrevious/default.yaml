@@ -1,0 +1,18 @@
+---
+# HassMediaPrevious - default
+# example: 이전 곡 재생해줘
+# context_area: true
+
+language: "ko"
+data:
+  - sentences:
+      - "(이전|지난) 곡 (재생해|틀어줘)"
+      - "(이전|지난) 노래 (재생해|틀어줘)"
+      - "다음 말고 이전 곡"
+    example: "이전 곡 재생해줘"
+    response: "default"
+  - sentences:
+      - "(이전|지난) 곡 재생해"
+      - "(이전|지난) 노래 재생해"
+    response: "default"
+    speech_to_phrase: true

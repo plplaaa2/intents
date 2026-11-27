@@ -1,0 +1,15 @@
+---
+# HassGetState - name_where
+# example: 제인 어디 있어?
+# slots: {name}
+
+language: "ko"
+data:
+  - sentences:
+      - "{name} 어디 있어"
+      - "{name} 지금 어디에 있어"
+      - "{name} 위치 알려줘"
+    example: "제인 어디 있어?"
+    name_domains:
+      - "person"
+    response: "where"

@@ -1,0 +1,13 @@
+---
+# HassShoppingListCompleteItem - item_only
+# example: 장보기 목록에서 사과 완료해줘
+# slots: {item}
+
+language: "ko"
+data:
+  - sentences:
+      - "장보기 목록에서 {shopping_list_item:item} 완료해줘"
+      - "장보기 목록에서 {shopping_list_item:item} 체크해줘"
+      - "{shopping_list_item:item}[을|를] 장보기 목록에서 완료해줘"
+    example: "장보기 목록에서 사과 완료해줘"
+    response: "item_completed"

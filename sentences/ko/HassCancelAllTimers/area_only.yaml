@@ -1,0 +1,13 @@
+---
+# HassCancelAllTimers - area_only
+# example: 주방 타이머 모두 취소해줘
+# slots: {area}
+
+language: "ko"
+data:
+  - sentences:
+      - "{area} 타이머 모두 <timer_cancel>"
+      - "모든 {area} 타이머 <timer_cancel>"
+      - "{area}에 있는 타이머 전부 <timer_cancel>"
+    example: "주방 타이머 모두 취소해줘"
+    response: "area"

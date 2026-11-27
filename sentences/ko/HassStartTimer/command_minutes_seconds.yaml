@@ -1,0 +1,11 @@
+---
+# HassStartTimer - command_minutes_seconds
+# example: 1분 1초 타이머 설정해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_minutes:minutes}분 {timer_seconds:seconds}초 뒤에 {timer_command:conversation_command}"
+      - "{timer_command:conversation_command} {timer_minutes:minutes}분 {timer_seconds:seconds}초 뒤에 실행해줘"
+    example: "1분 1초 뒤에 불 꺼줘"
+    response: "command"

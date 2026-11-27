@@ -1,0 +1,11 @@
+---
+# HassUnpauseTimer - area_only
+# example: 주방 타이머 재개해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{area} 타이머 다시 시작해줘"
+      - "{area} 타이머 재개해줘"
+    example: "주방 타이머 재개해줘"
+    response: "default"

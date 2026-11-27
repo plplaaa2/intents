@@ -1,0 +1,11 @@
+---
+# HassIncreaseTimer - hours_start_seconds
+# example: 1시간 {timer_seconds:start_seconds}초 타이머에서 늘려줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_seconds:start_seconds}초 타이머에서 {timer_hours:hours}시간 늘려줘"
+      - "{timer_seconds:start_seconds}초 타이머 {timer_hours:hours}시간 늘려줘"
+    example: "1시간 {timer_seconds:start_seconds}초 타이머에서 늘려줘"
+    response: "default"

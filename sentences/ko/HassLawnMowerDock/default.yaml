@@ -1,0 +1,12 @@
+---
+# HassLawnMowerDock - default
+# example: 잔디 깎기 중지해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "잔디 깎기 (중지|그만해|멈춰줘)"
+      - "잔디깎이 (충전대로 보내줘|도킹해줘|충전하러 보내줘)"
+      - "잔디깎이 기지로 돌아가줘"
+    example: "잔디 깎기 중지해줘"
+    response: "default"

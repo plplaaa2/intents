@@ -1,0 +1,11 @@
+---
+# HassStartTimer - name_hours
+# example: 1시간 타이머 설정해줘
+
+language: "ko"
+data:
+  - sentences:
+      - "{timer_name:name} 타이머 {timer_hours:hours}시간로 설정해줘"
+      - "{timer_hours:hours}시간 타이머 이름은 {timer_name:name}으로 설정해줘"
+    example: "피자 타이머 {timer_hours:hours}시간로 설정해줘"
+    response: "default"

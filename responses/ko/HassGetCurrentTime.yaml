@@ -3,12 +3,45 @@ responses:
   intents:
     HassGetCurrentTime:
       default: >
-        {% if slots.time.hour == 0: %}
-        오전 12시 {{ slots.time.minute }}분
-        {% elif slots.time.hour < 12: %}
-        오전 {{ slots.time.hour }}시 {{ slots.time.minute }}분
-        {% elif slots.time.hour == 12: %}
-        오후 12시 {{ slots.time.minute }}분
-        {% else: %}
-        오후 {{ slots.time.hour - 12 }}시 {{ slots.time.minute }}분
+        {% set h = slots.time.hour | int %}
+        {% set m = slots.time.minute | int %}
+
+        {# 1. 시간대(새벽/아침/오전/낮/오후/저녁/밤) 판별 #}
+        {% if h == 0 %}
+          {% set period = '자정' %}
+        {% elif 1 <= h <= 5 %}
+          {% set period = '새벽' %}
+        {% elif 6 <= h <= 8 %}
+          {% set period = '아침' %}
+        {% elif 9 <= h <= 11 %}
+          {% set period = '오전' %}
+        {% elif h == 12 %}
+          {% set period = '낮' %}
+        {% elif 13 <= h <= 17 %}
+          {% set period = '오후' %}
+        {% elif 18 <= h <= 20 %}
+          {% set period = '저녁' %}
+        {% else %}
+          {% set period = '밤' %}
+        {% endif %}
+
+        {# 2. 12시간제 시(Hour) 변환 #}
+        {% set display_h = 12 if h % 12 == 0 else h % 12 %}
+
+        {# 3. 분(Minute) 자연스럽게 변환 #}
+        {% if m == 0 %}
+          {% set min_str = ' 정각' %}
+        {% elif m == 30 %}
+          {% set min_str = ' 반' %}
+        {% else %}
+          {% set min_str = ' ' ~ m ~ '분' %}
+        {% endif %}
+
+        {# 4. 최종 문장 조합 (자정 12시 중복 방지) #}
+        {% if h == 0 and m == 0 %}
+        지금은 자정입니다.
+        {% elif h == 12 and m == 0 %}
+        지금은 낮 12시 정각입니다.
+        {% else %}
+        지금은 {{ period }} {{ display_h }}시{{ min_str }}입니다.
         {% endif %}

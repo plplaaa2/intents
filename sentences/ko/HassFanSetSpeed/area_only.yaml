@@ -6,7 +6,7 @@
 language: "ko"
 data:
   - sentences:
-      - "{area} 선풍기 속도[를] {fan_speed:percentage}[ ][%|퍼센트|프로][로] [<set>]"
-      - "{area}의 선풍기 속도[를] {fan_speed:percentage}[ ][%|퍼센트|프로][로] [<set>]"
+      - "{area}[의] 선풍기 (속도|스피드)[를] {fan_speed:percentage} (%|퍼센트|프로)[로] [<set>]"
+      - "{area}[의] 선풍기[를] {fan_speed:percentage} (%|퍼센트|프로) (속도|스피드)[로] [<set>]"
     example: "주방 선풍기 속도를 50%로 설정해줘"
     response: "default"

@@ -3,17 +3,27 @@
 # example: 천장 선풍기 속도를 50%로 설정해줘
 # slots: {name}, {percentage}
 
+---
+# HassFanSetSpeed - name_only
+# example: 천장 선풍기 속도를 50%로 설정해줘
+# slots: {name}, {percentage}
+
+---
+# HassFanSetSpeed - name_only (최소 압축 버전)
 language: "ko"
 data:
   - sentences:
-      - "{name} 속도[를] {fan_speed:percentage}[ ][%|퍼센트|프로][로] [<set>]"
-      - "{name} 풍속[을] {fan_speed:percentage}[ ][%|퍼센트|프로][로] [<set>]"
+      - "{name} (속도|스피드)[를] {fan_speed:percentage} (%|퍼센트|프로)[로] [<set>]"
+      - "{name} 풍속[을] {fan_speed:percentage} (%|퍼센트|프로)[로|으로] [<set>]"
+      - "{name}[를] {fan_speed:percentage} (%|퍼센트|프로) (속도|스피드)[로] [<set>]"
+      - "{name}[을] {fan_speed:percentage} (%|퍼센트|프로) 풍속[으로] [<set>]"
     example: "천장 선풍기 속도를 50%로 설정해줘"
     name_domains:
       - "fan"
     response: "default"
+
   - sentences:
-      - "{name} 속도를 {fan_speed:percentage}[ ]%로 설정해"
+      - "{name} (속도를|스피드를|풍속을) {fan_speed:percentage} (%|퍼센트)로 설정해"
     name_domains:
       - "fan"
     response: "default"

@@ -3,25 +3,54 @@
 # example: 거실에 커튼이 열려있어
 # slots: {area}, {domain}, {device_class}, {state}
 
+---
+# HassGetState - device_class_state_area
+# example: 거실에 커튼이 열려 있니 / 거실에 커튼 몇 개 열렸니
+# slots: {area}, {domain}, {device_class}, {state}
+
 language: "ko"
+lists:
+  cover_states_past:
+    values:
+      - in: "열렸"
+        out: "open"
+      - in: "닫혔"
+        out: "closed"
+
 data:
   - sentences:
-      - "{area}에 {cover_classes:device_class}(이|가) {cover_states:state}있어"
-    example: "거실에 커튼이 열려있어"
+      - "{area}[에|의] {cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "{area}[에|의] {cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "{area}[에|의] {cover_classes:device_class}(이|가) {cover_states_past:state}(어|니|나요)"
+    example: "거실에 커튼이 열려 있니"
     inferred_domain: "cover"
     response: "any"
+
   - sentences:
-      - "{area}에 모든 {cover_classes:device_class}(이|가) {cover_states:state}있어"
-    example: "거실에 모든 커튼이 열려있어"
+      - "{area}[에|의] 모든 {cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "{area}[에|의] 모든 {cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "{area}[에|의] 모든 {cover_classes:device_class}(이|가) {cover_states_past:state}(어|니|나요)"
+    example: "거실에 모든 커튼이 열려 있니"
     inferred_domain: "cover"
     response: "all"
+
   - sentences:
-      - "(어떤|어디) {area}에 {cover_classes:device_class}(이|가) {cover_states:state}있어"
-    example: "어떤 거실에 커튼이 열려있어"
+      - "{area}[에|의] (어떤|어느|어디) {cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "{area}[에|의] (어떤|어느|어디) {cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "{area}[에|의] (어떤|어느|어디) {cover_classes:device_class}(이|가) {cover_states_past:state}(어|니|나요)"
+      - "(어떤|어느|어디) {area}에 {cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "(어떤|어느|어디) {area}에 {cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "(어떤|어느|어디) {area}에 {cover_classes:device_class}(이|가) {cover_states_past:state}(어|니|나요)"
+    example: "거실에 어떤 커튼이 열려 있니"
     inferred_domain: "cover"
     response: "which"
+
   - sentences:
-      - "{area}에 얼마나 많은 {cover_classes:device_class}(이|가) {cover_states:state}있어"
-    example: "거실에 얼마나 많은 커튼이 열려있어"
+      - "{area}[에|의] (얼마나 많은|몇 개의) {cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "{area}[에|의] (얼마나 많은|몇 개의) {cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "{area}[에|의] {cover_classes:device_class}[이|가] 몇 개[나|가] {cover_states:state} (있어|있니|있나요)"
+      - "{area}[에|의] {cover_classes:device_class}[이|가] 몇 개[나|가] {cover_states:state}(있어|있니|있나요)"
+      - "{area}[에|의] {cover_classes:device_class}[이|가] 몇 개[나|가] {cover_states_past:state}(어|니|나요)"
+    example: "거실에 커튼 몇 개 열렸니"
     inferred_domain: "cover"
     response: "how_many"

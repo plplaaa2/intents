@@ -2,4 +2,4 @@ language: ko
 responses:
   intents:
     HassNevermind:
-      default: ""
+      default: "알겠습니다."

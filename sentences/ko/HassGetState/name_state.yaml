@@ -1,28 +1,54 @@
 ---
 # HassGetState - name_state
-# example: 현관문 잠겨있어
+# example: 현관문 잠겨 있니 / 거실 조명 켜져 있니
 # slots: {name}, {state}
 
 language: "ko"
+lists:
+  on_off_states_past:
+    values:
+      - in: "켜졌"
+        out: "on"
+      - in: "꺼졌"
+        out: "off"
+  cover_states_past:
+    values:
+      - in: "열렸"
+        out: "open"
+      - in: "닫혔"
+        out: "closed"
+  lock_states_past:
+    values:
+      - in: "잠겼"
+        out: "locked"
+      - in: "열렸"
+        out: "unlocked"
+
 data:
   # on/off domains (light, switch, fan)
   - sentences:
-      - "{name} [상태가] {on_off_states:state}있어"
-    example: "거실 조명 켜져있어"
+      - "{name} [상태가] {on_off_states:state} (있어|있니|있나요)"
+      - "{name} [상태가] {on_off_states:state}(있어|있니|있나요)"
+      - "{name} [상태가] {on_off_states_past:state}(어|니|나요)"
+    example: "거실 조명 켜져 있니"
     name_domains: "on_off"
     response: "one_yesno"
 
   # covers and valves
   - sentences:
-      - "{name} {cover_states:state}있어"
-    example: "왼쪽 커튼 닫혀있어"
+      - "{name} [상태가] {cover_states:state} (있어|있니|있나요)"
+      - "{name} [상태가] {cover_states:state}(있어|있니|있나요)"
+      - "{name} [상태가] {cover_states_past:state}(어|니|나요)"
+    example: "왼쪽 커튼 닫혀 있니"
     name_domains: "open_closed"
     response: "one_yesno"
 
   # locks
   - sentences:
-      - "{name} {lock_states:state}있어"
-    example: "현관문 잠겨있어"
+      - "{name} [상태가] {lock_states:state} (있어|있니|있나요)"
+      - "{name} [상태가] {lock_states:state}(있어|있니|있나요)"
+      - "{name} [상태가] {lock_states_past:state}(어|니|나요)"
+    example: "현관문 잠겨 있니"
     name_domains:
       - "lock"
     response: "one_yesno"
@@ -32,8 +58,9 @@ data:
       - "{name} {bs_iya_states:state}이야"
       - "{name} {bs_dwaesseo_states:state}됐어"
       - "{name} {bs_weo_states:state}워"
-      - "{name} {bs_isseo_states:state}있어"
-      - "{name}[이] {bs_jyeoisseo_states:state}져있어"
+      - "{name} {bs_isseo_states:state} (있어|있니|있나요)"
+      - "{name} {bs_isseo_states:state}(있어|있니|있나요)"
+      - "{name}[이] {bs_jyeoisseo_states:state}(져있어|져 있어|져있니|져 있니|져있나요|져 있나요)"
       - "{name} {bs_hae_states:state}해"
       - "{name} {bs_ya_states:state}야"
     example: "휴대폰 충전 중이야"

@@ -2,4 +2,4 @@ language: ko
 responses:
   intents:
     HassGetCurrentDate:
-      default: "{{ slots.date.year }}년 {{ slots.date.month }}월 {{ slots.date.day }}일"
+      default: "{{ slots.date.year }}년 {{ slots.date.month }}월 {{ slots.date.day }}일 입니다."

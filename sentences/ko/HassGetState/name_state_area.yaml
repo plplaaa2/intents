@@ -1,22 +1,40 @@
 ---
 # HassGetState - name_state_area
-# example: 거실 왼쪽 커튼 닫혀있어
+# example: 거실 왼쪽 커튼 닫혀 있니 / 현관 앞문 잠겼니
 # slots: {name}, {state}, {area}
 
 language: "ko"
+lists:
+  cover_states_past:
+    values:
+      - in: "열렸"
+        out: "open"
+      - in: "닫혔"
+        out: "closed"
+  lock_states_past:
+    values:
+      - in: "잠겼"
+        out: "locked"
+      - in: "열렸"
+        out: "unlocked"
+
 data:
   # covers
   - sentences:
-      - "{area} {name} {cover_states:state}있어"
-    example: "거실 왼쪽 커튼 닫혀있어"
+      - "{area}[에|의] {name} [상태가] {cover_states:state} (있어|있니|있나요)"
+      - "{area}[에|의] {name} [상태가] {cover_states:state}(있어|있니|있나요)"
+      - "{area}[에|의] {name} [상태가] {cover_states_past:state}(어|니|나요)"
+    example: "거실 왼쪽 커튼 닫혀 있니"
     name_domains:
       - "cover"
     response: "one_yesno"
 
   # locks
   - sentences:
-      - "{area} {name} {lock_states:state}있어"
-    example: "현관 앞문 잠겨있어"
+      - "{area}[에|의] {name} [상태가] {lock_states:state} (있어|있니|있나요)"
+      - "{area}[에|의] {name} [상태가] {lock_states:state}(있어|있니|있나요)"
+      - "{area}[에|의] {name} [상태가] {lock_states_past:state}(어|니|나요)"
+    example: "현관 앞문 잠겨 있니"
     name_domains:
       - "lock"
     response: "one_yesno"

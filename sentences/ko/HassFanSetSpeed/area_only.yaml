@@ -7,6 +7,13 @@ language: "ko"
 data:
   - sentences:
       - "{area}[의] 선풍기 (속도|스피드)[를] {fan_speed:percentage} (%|퍼센트|프로)[로] [<set>]"
+      - "{area}[의] 선풍기 풍속[을] {fan_speed:percentage} (%|퍼센트|프로)[로|으로] [<set>]"
       - "{area}[의] 선풍기[를] {fan_speed:percentage} (%|퍼센트|프로) (속도|스피드)[로] [<set>]"
+      - "{area}[의] 선풍기[를] {fan_speed:percentage} (%|퍼센트|프로) 풍속[으로] [<set>]"
     example: "주방 선풍기 속도를 50%로 설정해줘"
     response: "default"
+
+  - sentences:
+      - "{area}[의] 선풍기 (속도를|스피드를|풍속을) {fan_speed:percentage} (%|퍼센트)로 설정해"
+    response: "default"
+    speech_to_phrase: true

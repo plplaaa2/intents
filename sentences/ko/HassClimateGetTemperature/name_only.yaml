@@ -7,7 +7,9 @@ language: "ko"
 data:
   - sentences:
       - "{name}[의] <temp> 몇 도야"
-      - "{name}[의] <temp> (알아|알려줘|말해줘)"
+      - "{name}[의] <temp> 몇 도니"
+      - "{name}[의] <temp> 얼마야"
+      - "{name}[의] <temp> (어때|아니|알아|알려줘|알려줄래|말해줘)"
       - "{name}[의] <temp> <what_is>"
     example: "온도조절기 온도 몇 도야"
     name_domains:

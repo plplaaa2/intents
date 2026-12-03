@@ -7,13 +7,12 @@
 language: "ko"
 data:
   - sentences:
-      - "[선풍기] 속도[를] {fan_speed:percentage}[ ][%|퍼센트|프로][로] [<set>]"
-      - "[선풍기] 스피드[를] {fan_speed:percentage}[ ][%|퍼센트|프로][로] [<set>]"
-      - "선풍기[를] {fan_speed:percentage}[ ][%|퍼센트|프로] 속도[로] [<set>]"
+      - "[선풍기] (속도|스피드)[를] {fan_speed:percentage} (%|퍼센트|프로)[로] [<set>]"
+      - "선풍기[를] {fan_speed:percentage} (%|퍼센트|프로) (속도|스피드)[로] [<set>]"
     example: "선풍기 속도를 50%로 설정해줘"
     response: "default"
   - sentences:
-      - "선풍기 속도를 {fan_speed:percentage}[ ]%로 설정[해]"
-      - "선풍기 스피드를 {fan_speed:percentage}[ ]%로 설정[해]"
+      - "선풍기 (속도|스피드)를 {fan_speed:percentage}%로 설정[해]"
+      - "선풍기 (속도|스피드)를 {fan_speed:percentage}퍼센트로 설정[해]"
     response: "default"
     speech_to_phrase: true

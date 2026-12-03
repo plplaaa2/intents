@@ -1,14 +1,15 @@
 ---
 # HassVacuumStart - name_only
-# example: 로버 청소 시작해줘
+# example: 로버 청소 시작해 / 로버 청소기 돌려줄래
 # slots: {name}
 
 language: "ko"
 data:
   - sentences:
-      - "{name} 청소 시작해줘"
-      - "{name} 청소기 돌려줘"
-    example: "로버 청소 시작해줘"
+      - "{name}[이|가|는|은|로|으로] [청소기] 청소[를] (해|해줘|해줄래|해주겠니|해라|시작해|시작해줘|시작해줄래|시작해라)"
+      - "{name}[을|를] [청소기] (돌려|돌려줘|돌려줄래|돌려라|켜|켜줘|켜줄래|켜라|작동해|작동해줘|작동시켜|작동시켜줘|시작해|시작해줘)"
+      - "{name} [청소기] (청소|작동) 시작[해|해줘|해줄래|해라]"
+    example: "로버 청소 시작해"
     name_domains:
       - "vacuum"
     response: "default"

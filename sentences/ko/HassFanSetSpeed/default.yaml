@@ -12,6 +12,6 @@ data:
     example: "선풍기 속도를 50%로 설정해줘"
     response: "default"
   - sentences:
-      - "선풍기 속도를 {fan_speed:percentage}[ ]%로 설정[해] [<set>]"
+      - "선풍기 속도를 {fan_speed:percentage}[ ]%로 설정[해]"
     response: "default"
     speech_to_phrase: true

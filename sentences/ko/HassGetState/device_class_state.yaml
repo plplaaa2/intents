@@ -3,25 +3,51 @@
 # example: 창문이 열려있어
 # slots: {domain}, {device_class}, {state}
 
+---
+# HassGetState - device_class_state
+# example: 창문 몇 개 열렸니 / 창문이 열려 있니
+# slots: {domain}, {device_class}, {state}
+
 language: "ko"
+lists:
+  cover_states_past:
+    values:
+      - in: "열렸"
+        out: "open"
+      - in: "닫혔"
+        out: "closed"
+
 data:
   - sentences:
-      - "{cover_classes:device_class}(이|가) {cover_states:state}있어"
-    example: "창문이 열려있어"
+      - "{cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "{cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "{cover_classes:device_class}(이|가) {cover_states_past:state}(어|니|나요)"
+    example: "창문이 열려 있니"
     inferred_domain: "cover"
     response: "any"
+
   - sentences:
-      - "모든 {cover_classes:device_class}(이|가) {cover_states:state}있어"
-    example: "모든 창문이 열려있어"
+      - "모든 {cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "모든 {cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "모든 {cover_classes:device_class}(이|가) {cover_states_past:state}(어|니|나요)"
+    example: "모든 창문이 열려 있니"
     inferred_domain: "cover"
     response: "all"
+
   - sentences:
-      - "(어떤|어디) {cover_classes:device_class}(이|가) {cover_states:state}있어"
-    example: "어떤 창문이 열려있어"
+      - "(어떤|어느|어디) {cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "(어떤|어느|어디) {cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "(어떤|어느|어디) {cover_classes:device_class}(이|가) {cover_states_past:state}(어|니|나요)"
+    example: "어떤 창문이 열려 있니"
     inferred_domain: "cover"
     response: "which"
+
   - sentences:
-      - "얼마나 많은 {cover_classes:device_class}(이|가) {cover_states:state}있어"
-    example: "얼마나 많은 창문이 열려있어"
+      - "(얼마나 많은|몇 개의) {cover_classes:device_class}(이|가) {cover_states:state} (있어|있니|있나요)"
+      - "(얼마나 많은|몇 개의) {cover_classes:device_class}(이|가) {cover_states:state}(있어|있니|있나요)"
+      - "{cover_classes:device_class}[이|가] 몇 개[나|가] {cover_states:state} (있어|있니|있나요)"
+      - "{cover_classes:device_class}[이|가] 몇 개[나|가] {cover_states:state}(있어|있니|있나요)"
+      - "{cover_classes:device_class}[이|가] 몇 개[나|가] {cover_states_past:state}(어|니|나요)"
+    example: "창문 몇 개 열렸니"
     inferred_domain: "cover"
     response: "how_many"

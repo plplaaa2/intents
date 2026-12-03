@@ -5,8 +5,45 @@ responses:
       # the number of names returned is limited to 4, in case there are more, the first 3 names and the remaining count is returned
       # with 4 names or less, the names are joined with a comma ", " and the last name is joined with " and "
 
-      one: "{{ slots.name }}의 상태는 {{ state.state_with_unit }}입니다"
-
+language: ko
+responses:
+  intents:
+    HassGetState:
+      one: |
+        {% set unit_map = {
+          '°C': '도',
+          '°F': '화씨 도',
+          '%': '퍼센트',
+          'W': '와트',
+          'kW': '킬로와트',
+          'kWh': '킬로와트시',
+          'lx': '럭스',
+          'ppm': '피피엠',
+          'µg/m³': '마이크로그램',
+          'hPa': '헥토파스칼',
+          'V': '볼트',
+          'A': '암페어'
+        } %}
+        {% set state_map = {
+          'on': '켜져 있습니다',
+          'off': '꺼져 있습니다',
+          'open': '열려 있습니다',
+          'closed': '닫혀 있습니다',
+          'locked': '잠겨 있습니다',
+          'unlocked': '잠금 해제되어 있습니다',
+          'home': '집에 있습니다',
+          'not_home': '외출 중입니다'
+        } %}
+        {% set unit = state.attributes.get('unit_of_measurement') %}
+        {% if unit %}
+          {% set spoken_unit = unit_map.get(unit, unit) %}
+          {{ slots.name }}는 {{ state.state }}{{ spoken_unit }}입니다
+        {% elif state.state in state_map %}
+          {{ slots.name }}는 {{ state_map[state.state] }}
+        {% else %}
+          {{ slots.name }}의 상태는 {{ state.state }}입니다
+        {% endif %}
+        
       one_yesno: |
         {% set state_names = {
           'on': '켜짐',

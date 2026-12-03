@@ -1,15 +1,15 @@
 ---
 # HassVacuumReturnToBase - name_only
-# example: 로버를 충전대로 보내줘
+# example: 로버 집으로 돌아가 / 로버 집에 가줘
 # slots: {name}
 
 language: "ko"
 data:
   - sentences:
-      - "{name}[을|를] 충전대로 보내줘"
-      - "{name} 청소기 충전대로 돌아가줘"
-      - "{name} 충전대로 복귀해줘"
-    example: "로버를 충전대로 보내줘"
+      - "{name}[이|가|는|은] [청소기] (집|충전대|도크|스테이션)(으로|로|에) (돌아가|돌아가줘|돌아가라|가|가줘|가라|복귀해|복귀해줘|복귀해라)"
+      - "{name}[을|를] [청소기] (집|충전대|도크|스테이션)(으로|로|에) (보내|보내줘|돌려보내|돌려보내줘)"
+      - "{name} [청소기] (집|충전대|도크|스테이션) 복귀[해|해줘|시켜|시켜줘]"
+    example: "로버 집으로 돌아가"
     name_domains:
       - "vacuum"
     response: "default"

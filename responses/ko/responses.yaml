@@ -1,0 +1,9 @@
+language: ko
+responses:
+  intents:
+    HassRespond:
+      joke: "로봇청소기한테 청소 시켜놓고 쉬는 게 제일 웃긴 농담 아닐까요?"
+      goodnight: "오늘 하루도 수고하셨어요. 편안히 주무세요."
+      leaving: "조심히 다녀오세요! 나가는 동안 집안 상태는 잘 지켜볼게요."
+      arrived: "어서 오세요! 오늘 하루는 어떠셨나요?"
+      alive: "네, 깨어 있고 잘 들리고 있습니다!"

@@ -21,4 +21,14 @@ responses:
           'windy': '바람',
           'windy-variant': '바람과 구름'
         } %}
-        {{ state.attributes.get('temperature') }} {{ state.attributes.get('temperature_unit') }}, {{ weather_condition.get((state.state | string).lower(), "") }}
+        {% set condition = weather_condition.get((state.state | string).lower(), "알 수 없음") %}
+        {% set temp = state.attributes.get('temperature') %}
+        {% set humidity = state.attributes.get('humidity') %}
+        {% set wind_speed = state.attributes.get('wind_speed') %}
+        {% set wind_unit = state.attributes.get('wind_speed_unit', 'm/s') %}
+
+        현재 {{ state.attributes.get('friendly_name', '지역') }}의 날씨는 {{ condition }}이며, 
+        기온은 {{ temp }}도{% if humidity is not none %}, 습도는 {{ humidity }}퍼센트{% endif %}입니다.
+        {% if wind_speed is not none and wind_speed | float > 0 %}
+        바람은 초속 {{ wind_speed }}미터 수준으로 불고 있습니다.
+        {% endif %}
